@@ -1,0 +1,917 @@
+{
+  "version": 1,
+  "updated": "2026-12-14",
+  "phases": [
+    {
+      "id": 0,
+      "name": "Documentation readiness",
+      "duration": "1 week",
+      "dependencies": [],
+      "tasks": [
+        {
+          "id": "P00-T01",
+          "title": "Audit 40 PDFs",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P00-T02",
+          "title": "Cross-document gap analysis",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P00-T03",
+          "title": "Resolve technical contradictions",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P00-T04",
+          "title": "Finalize business rules",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P00-T05",
+          "title": "Requirement-level traceability",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P00-T06",
+          "title": "Physical database schema",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P00-T07",
+          "title": "Executable OpenAPI contracts",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P00-T08",
+          "title": "Clinical AI JSON schemas",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P00-T09",
+          "title": "Business state machines",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P00-T10",
+          "title": "Implementation backlog",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P00-T11",
+          "title": "Acceptance criteria",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P00-T12",
+          "title": "Clinical and regulatory gates",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P00-T13",
+          "title": "Completion report",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Development agents and repository",
+      "duration": "1 week",
+      "dependencies": [
+        0
+      ],
+      "tasks": [
+        {
+          "id": "P01-T01",
+          "title": "Repository and branching",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P01-T02",
+          "title": "Codex configurations",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P01-T03",
+          "title": "Cursor rules",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P01-T04",
+          "title": "Agent handoffs",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P01-T05",
+          "title": "Independent sample task verification",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Core architecture and infrastructure",
+      "duration": "1\u20132 weeks",
+      "dependencies": [
+        1
+      ],
+      "tasks": [
+        {
+          "id": "P02-T01",
+          "title": "Flutter projects",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P02-T02",
+          "title": "Spring Boot and FastAPI",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P02-T03",
+          "title": "Docker Compose and database",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P02-T04",
+          "title": "API errors and health checks",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P02-T05",
+          "title": "Secrets and audit logging",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P02-T06",
+          "title": "CI builds and tests",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Branding and design system",
+      "duration": "1 week",
+      "dependencies": [
+        2
+      ],
+      "tasks": [
+        {
+          "id": "P03-T01",
+          "title": "Logo and icons",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P03-T02",
+          "title": "Design tokens",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P03-T03",
+          "title": "Shared components",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P03-T04",
+          "title": "Responsive layouts",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P03-T05",
+          "title": "Urdu RTL and accessibility",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Authentication and authorization",
+      "duration": "1\u20132 weeks",
+      "dependencies": [
+        2
+      ],
+      "tasks": [
+        {
+          "id": "P04-T01",
+          "title": "Keycloak OIDC",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P04-T02",
+          "title": "Registration and recovery",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P04-T03",
+          "title": "MFA and session revocation",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P04-T04",
+          "title": "RBAC",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P04-T05",
+          "title": "Cross-user authorization tests",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Doctor verification",
+      "duration": "1\u20132 weeks",
+      "dependencies": [
+        4
+      ],
+      "tasks": [
+        {
+          "id": "P05-T01",
+          "title": "Professional profile",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P05-T02",
+          "title": "Credential uploads",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P05-T03",
+          "title": "Admin review",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P05-T04",
+          "title": "Resubmission and expiry",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P05-T05",
+          "title": "Suspension and audit",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Subscriptions and payments",
+      "duration": "1\u20132 weeks",
+      "dependencies": [
+        5
+      ],
+      "tasks": [
+        {
+          "id": "P06-T01",
+          "title": "Plans and 30-day entitlement",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P06-T02",
+          "title": "Receipt submission",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P06-T03",
+          "title": "Manual payment approval",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P06-T04",
+          "title": "Renewal and expiry",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P06-T05",
+          "title": "Usage limits and refunds",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P06-T06",
+          "title": "Backend entitlement tests",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Patient management and consent",
+      "duration": "1\u20132 weeks",
+      "dependencies": [
+        4,
+        5
+      ],
+      "tasks": [
+        {
+          "id": "P07-T01",
+          "title": "Patient registration and linking",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P07-T02",
+          "title": "Duplicate detection",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P07-T03",
+          "title": "Consent and access grants",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P07-T04",
+          "title": "Revocation tests",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P07-T05",
+          "title": "History and secure uploads",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Appointments and consultations",
+      "duration": "2 weeks",
+      "dependencies": [
+        6,
+        7,
+        3
+      ],
+      "tasks": [
+        {
+          "id": "P08-T01",
+          "title": "Doctor discovery and appointments",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P08-T02",
+          "title": "Clinical workspace",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P08-T03",
+          "title": "Symptoms and observations",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P08-T04",
+          "title": "History and notes",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P08-T05",
+          "title": "Synthetic consultation tests",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Medical knowledge and RAG",
+      "duration": "2\u20133 weeks",
+      "dependencies": [
+        2
+      ],
+      "tasks": [
+        {
+          "id": "P09-T01",
+          "title": "PDF inventory and licensing",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P09-T02",
+          "title": "Extraction and OCR",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P09-T03",
+          "title": "Clinical review workflow",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P09-T04",
+          "title": "Chunking and embeddings",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P09-T05",
+          "title": "Hybrid retrieval and citations",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P09-T06",
+          "title": "Knowledge release and evaluation",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Clinical AI engine",
+      "duration": "3\u20135 weeks",
+      "dependencies": [
+        8,
+        9
+      ],
+      "tasks": [
+        {
+          "id": "P10-T01",
+          "title": "Provider gateway and mocks",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P10-T02",
+          "title": "Structured context and clarification",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P10-T03",
+          "title": "Emergency screening integration",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P10-T04",
+          "title": "Differential and investigations",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P10-T05",
+          "title": "Medication considerations",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P10-T06",
+          "title": "Evidence verification and abstention",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P10-T07",
+          "title": "Synthetic evaluation",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Clinical safety and prescriptions",
+      "duration": "2\u20133 weeks",
+      "dependencies": [
+        10
+      ],
+      "tasks": [
+        {
+          "id": "P11-T01",
+          "title": "Approved rule engine integration",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P11-T02",
+          "title": "Allergy and interaction checks",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P11-T03",
+          "title": "Final safety revalidation",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P11-T04",
+          "title": "Doctor approval and release",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P11-T05",
+          "title": "PDF and QR verification",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P11-T06",
+          "title": "Amendments and safety tests",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Administration and notifications",
+      "duration": "1\u20132 weeks",
+      "dependencies": [
+        6,
+        8,
+        11
+      ],
+      "tasks": [
+        {
+          "id": "P12-T01",
+          "title": "Admin dashboards",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P12-T02",
+          "title": "Revenue and usage reports",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P12-T03",
+          "title": "Knowledge governance",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P12-T04",
+          "title": "Notifications and reminders",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P12-T05",
+          "title": "Restricted audit access",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Integration and validation",
+      "duration": "2\u20134 weeks",
+      "dependencies": [
+        3,
+        12
+      ],
+      "tasks": [
+        {
+          "id": "P13-T01",
+          "title": "End-to-end and contract tests",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P13-T02",
+          "title": "Security and privacy tests",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P13-T03",
+          "title": "Performance and recovery",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P13-T04",
+          "title": "Accessibility",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P13-T05",
+          "title": "Independent clinical evaluation",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P13-T06",
+          "title": "Release evidence",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Supervised pilot and release",
+      "duration": "Approval dependent",
+      "dependencies": [
+        13
+      ],
+      "tasks": [
+        {
+          "id": "P14-T01",
+          "title": "Synthetic rehearsal",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P14-T02",
+          "title": "Clinical and regulatory authorization",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P14-T03",
+          "title": "Supervised pilot",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P14-T04",
+          "title": "Resolve pilot findings",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P14-T05",
+          "title": "Production readiness review",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        },
+        {
+          "id": "P14-T06",
+          "title": "Controlled launch",
+          "status": "pending",
+          "owner": "",
+          "evidence": "",
+          "notes": ""
+        }
+      ]
+    }
+  ],
+  "blockers": [
+    {
+      "title": "Medical PDF collection",
+      "status": "open",
+      "notes": "Needed for actual knowledge assessment; synthetic pipeline work can proceed."
+    },
+    {
+      "title": "Clinical reviewers and medication safety",
+      "status": "open",
+      "notes": "Required before real-patient clinical use."
+    },
+    {
+      "title": "Regulatory and privacy assessment",
+      "status": "open",
+      "notes": "Required before authorized clinical pilot."
+    },
+    {
+      "title": "Production model and hosting approval",
+      "status": "open",
+      "notes": "Select after evaluation and privacy review."
+    },
+    {
+      "title": "Payment merchant arrangements",
+      "status": "open",
+      "notes": "Required before paid commercial launch."
+    }
+  ],
+  "history": []
+}
